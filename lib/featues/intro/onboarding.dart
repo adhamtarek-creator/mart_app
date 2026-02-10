@@ -6,6 +6,7 @@ import 'package:mart_app/core/styles/AppColors.dart';
 import 'package:mart_app/core/styles/textstyles.dart';
 import 'package:mart_app/core/widgets/custom_button.dart';
 import 'package:mart_app/featues/auth/login.dart';
+import 'package:mart_app/main/main_screen.dart';
 
 class Onboarding extends StatelessWidget {
   const Onboarding({super.key});
@@ -51,7 +52,7 @@ class Onboarding extends StatelessWidget {
                     text: "Get started",
                     color: Appcolors.primarycolor,
                     onpressed: () {
-                      pushto(context, Login());
+                      pushto(context, MainScreen());
                     },
                   ),
                 ],

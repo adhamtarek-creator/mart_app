@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:mart_app/core/styles/AppColors.dart';
 
 class PasswordForm extends StatefulWidget {
-  const PasswordForm({super.key});
-
+  const PasswordForm({super.key, this.validator});
+  final String? Function(String?)? validator;
   @override
   State<PasswordForm> createState() => _PasswordFormState();
 }
@@ -42,6 +42,7 @@ class _PasswordFormState extends State<PasswordForm> {
           borderSide: BorderSide(color: Colors.red),
         ),
       ),
+      validator: widget.validator,
     );
   }
 }

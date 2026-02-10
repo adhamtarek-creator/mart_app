@@ -12,6 +12,9 @@ class MartApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(home: SplachScreen());
+    return const MaterialApp(
+      debugShowCheckedModeBanner: false,
+      home: SplachScreen(),
+    );
   }
 }
