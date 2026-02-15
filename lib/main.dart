@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:mart_app/featues/intro/splach_screen.dart';
 
-// emulator -avd Pixel_7 -gpu swiftshader_indirect
+
 
 void main() {
   runApp(const MartApp());

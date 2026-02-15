@@ -6,7 +6,7 @@ import 'package:mart_app/core/styles/AppColors.dart';
 import 'package:mart_app/core/styles/textstyles.dart';
 import 'package:mart_app/core/widgets/emailform.dart';
 import 'package:mart_app/core/widgets/item_card.dart';
-import 'package:mart_app/core/widgets/items_row.dart';
+import 'package:mart_app/featues/Items/ProductModels.dart';
 
 class Home extends StatelessWidget {
   const Home({super.key});
@@ -44,7 +44,20 @@ class Home extends StatelessWidget {
               ),
               SizedBox(height: 20),
 
-              ItemsRow(),
+              SizedBox(
+                height: 250,
+                child: ListView.separated(
+                  scrollDirection: Axis.horizontal,
+                  itemCount: excexlusiveOffers.length,
+
+                  separatorBuilder: (context, index) {
+                    return SizedBox(width: 10);
+                  },
+                  itemBuilder: (context, index) {
+                    return ItemCard(model: excexlusiveOffers[index]);
+                  },
+                ),
+              ),
               SizedBox(height: 20),
               Row(
                 children: [
@@ -63,7 +76,20 @@ class Home extends StatelessWidget {
                 ],
               ),
               SizedBox(height: 20),
-              ItemsRow(),
+              SizedBox(
+                height: 250,
+                child: ListView.separated(
+                  scrollDirection: Axis.horizontal,
+                  itemCount: bestSelling.length,
+
+                  separatorBuilder: (context, index) {
+                    return SizedBox(width: 10);
+                  },
+                  itemBuilder: (context, index) {
+                    return ItemCard(model: bestSelling[index]);
+                  },
+                ),
+              ),
             ],
           ),
         ),
