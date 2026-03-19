@@ -7,6 +7,7 @@ import 'package:mart_app/core/styles/textstyles.dart';
 import 'package:mart_app/core/widgets/custom_button.dart';
 import 'package:mart_app/core/widgets/emailform.dart';
 import 'package:mart_app/core/widgets/passwordform.dart';
+import 'package:mart_app/featues/auth/auth_screen.dart';
 import 'package:mart_app/featues/auth/login.dart';
 
 class Signup extends StatelessWidget {
@@ -62,7 +63,9 @@ class Signup extends StatelessWidget {
             CustomButton(
               color: Appcolors.primarycolor,
               text: "Sign up",
-              onpressed: () {},
+              onpressed: () {
+                push(context, AuthScreen());
+              },
             ),
             SizedBox(height: 10),
 

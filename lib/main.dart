@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:mart_app/featues/auth/signup.dart';
 import 'package:mart_app/featues/intro/splach_screen.dart';
 
 
@@ -14,7 +15,7 @@ class MartApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return const MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: SplachScreen(),
+      home: Signup(),
     );
   }
 }
